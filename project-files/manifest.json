@@ -1,0 +1,24 @@
+{
+  "app_id": "hello_world-9ea600fc",
+  "display_name": "航班光点",
+  "version": "0.3.0",
+  "api": "2.26",
+  "entry": "index.lua",
+  "display": {
+    "orientation": "landscape"
+  },
+  "author": "Mark",
+  "description": "桌面摆件：第一次选一座城市，之后只看这座城市上空的航班光点。没有呼号、没有高度、没有航线，残影就是尾迹。",
+  "app_icon_s": "icon_s",
+  "app_icon_l": "icon_l",
+  "permissions": [
+    "net"
+  ],
+  "requires": [
+    "ui"
+  ],
+  "display_names": {
+    "zh": "航班光点",
+    "en": "Flight Dots"
+  }
+}

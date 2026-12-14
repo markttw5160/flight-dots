@@ -1,0 +1,95 @@
+{
+  "format": "xtapp-studio-project-archive",
+  "version": 1,
+  "project": {
+    "sourceProjectId": "e3e1a33d-f9f2-437c-98ff-f6892d5b3f02",
+    "name": "航班光点",
+    "device": "x4_pro",
+    "manifest": {
+      "app_id": "hello_world-9ea600fc",
+      "display_name": "航班光点",
+      "version": "0.3.0",
+      "api": "2.26",
+      "entry": "index.lua",
+      "display": {
+        "orientation": "landscape"
+      },
+      "author": "Mark",
+      "description": "桌面摆件：第一次选一座城市，之后只看这座城市上空的航班光点。没有呼号、没有高度、没有航线，残影就是尾迹。",
+      "app_icon_s": "icon_s",
+      "app_icon_l": "icon_l",
+      "permissions": [
+        "net"
+      ],
+      "requires": [
+        "ui"
+      ],
+      "display_names": {
+        "zh": "航班光点",
+        "en": "Flight Dots"
+      }
+    },
+    "assetRefs": {
+      "icon_l": {
+        "bpp": 1,
+        "contentHash": "3ce84045f9066d58ca325ced61ff7345aea1b156541d8b704570278a17743028",
+        "height": 150,
+        "key": "icon_l",
+        "origin": "template",
+        "width": 200
+      },
+      "icon_s": {
+        "bpp": 1,
+        "contentHash": "9a31469ee08372bf8778c6154cb11bcc37e6ba93bf3f9e7a6b397eb1799b61d5",
+        "height": 100,
+        "key": "icon_s",
+        "origin": "template",
+        "width": 100
+      }
+    },
+    "folders": [],
+    "presentation": {
+      "storeCover": null
+    }
+  },
+  "sourceFiles": [
+    "app/china.lua",
+    "app/cities.lua",
+    "app/config.lua",
+    "app/geo.lua",
+    "app/keys.lua",
+    "app/opensky.lua",
+    "app/picker.lua",
+    "app/render.lua",
+    "app/strings.lua",
+    "index.lua",
+    "manifest.json"
+  ],
+  "assets": [
+    {
+      "key": "icon_l",
+      "width": 200,
+      "height": 150,
+      "bpp": 1,
+      "contentHash": "3ce84045f9066d58ca325ced61ff7345aea1b156541d8b704570278a17743028",
+      "process": {},
+      "xicPath": "assets/xic/icon_l.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "icon_s",
+      "width": 100,
+      "height": 100,
+      "bpp": 1,
+      "contentHash": "9a31469ee08372bf8778c6154cb11bcc37e6ba93bf3f9e7a6b397eb1799b61d5",
+      "process": {},
+      "xicPath": "assets/xic/icon_s.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    }
+  ],
+  "exportedAt": "2026-12-14T07:18:29.342Z"
+}
